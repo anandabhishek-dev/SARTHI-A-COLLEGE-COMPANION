@@ -1,0 +1,29 @@
+{
+  "name": "college-time-manager",
+  "version": "1.0.0",
+  "description": "College Time Manager - timetable, activities, authentication and premium services",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "college",
+    "timetable",
+    "time-manager",
+    "student"
+  ],
+  "author": "Abhishek Anand",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^18.0.6",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "google-auth-library": "^11.2.0",
+    "razorpay": "^2.9.8"
+  }
+}
