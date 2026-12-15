@@ -5,3 +5,20 @@ data/*.db-shm
 data/*.db-wal
 .env
 .env.*
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+.next/
+dist/
+build/
+
+# System files
+.DS_Store
+*.log
